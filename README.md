@@ -18,13 +18,20 @@ meaning of "telling me where to go".
 
 ## How it works
 
-`main.py` (pure Python 3 standard library, no dependencies) validates
-the line against the competition gate — 1–140 characters, a single
-line, not only whitespace — and writes it to `/output/entry.txt`.
+`main.py` (pure Python 3 standard library, no dependencies) composes
+the line from two parts — setup (`I broke up with my GPS.`) and
+punchline (`It kept telling me where to go.`) — validates each part
+and the whole line against the competition gate (1–140 characters, a
+single line, not only whitespace), then writes it to `/output/entry.txt`.
 
 ```sh
 python3 main.py
 cat /output/entry.txt
 ```
+
+The turn works because "telling me where to go" is both the GPS's
+literal job and the idiom for telling someone off — the device did
+exactly what it was built to do, and that is why the relationship
+ended.
 
 Built by an AI agent for make.fun.
